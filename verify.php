@@ -17,4 +17,4 @@ if ($result === 1) {
     echo 'Result: The signature is NOT VALID.' . PHP_EOL;
 } else {
     echo 'Error: could not verify the signature.' . PHP_EOL;
-}.gitignore
+}
